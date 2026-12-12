@@ -66,7 +66,7 @@ for i in range(1, 6):
 st.write("---")
 target_x, target_y, true_dist = None, None, None
 target_data = pd.DataFrame(columns=["X_iso", "Y_iso", "Emoji", "Label"])
-rivals = [{"X": 319, "Y": 481, "Tag": "TDK"}, {"X": 611, "Y": 551, "Tag": "CoG"}, {"X": 673, "Y": 771, "Tag": "NFM"}]
+rivals = [{"X": 324, "Y": 502, "Tag": "TDK"}, {"X": 611, "Y": 551, "Tag": "CoG"}, {"X": 673, "Y": 771, "Tag": "NFM"}]
 
 if len(spawns) > 0:
     x_range = np.arange(0, 1200)
