@@ -37,7 +37,7 @@ st.subheader("📍 Alliance Hive Coordinates")
 
 default_alliances = [
     {"Tag": "NCI", "X": 356, "Y": 721},
-    {"Tag": "TDK", "X": 319, "Y": 481},
+    {"Tag": "TDK", "X": 324, "Y": 502},
     {"Tag": "CoG", "X": 611, "Y": 551},
     {"Tag": "NFM", "X": 673, "Y": 771}
 ]
