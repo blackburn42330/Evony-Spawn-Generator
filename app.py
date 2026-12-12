@@ -50,7 +50,7 @@ for i in range(1, 6):
 
 st.write("---")
 target_data = pd.DataFrame(columns=["X_iso", "Y_iso", "Emoji", "Label", "Name"])
-rivals = [{"X": 673, "Y": 771, "Tag": "NFM"}, {"X": 297, "Y": 791, "Tag": "NCI"}, {"X": 319, "Y": 481, "Tag": "TDK"}]
+rivals = [{"X": 673, "Y": 771, "Tag": "NFM"}, {"X": 297, "Y": 791, "Tag": "NCI"}, {"X": 324, "Y": 502, "Tag": "TDK"}]
 
 if len(spawns) > 0:
     X, Y = np.meshgrid(np.arange(0, 1200), np.arange(0, 1200))
